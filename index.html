@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>급식정보 조회 앱</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1>급식정보 조회 앱</h1>
+        <p>날짜를 선택하면 해당 일자의 급식 정보를 보여줍니다.</p>
+      </header>
+
+      <section class="controls">
+        <label for="meal-date">조회 날짜</label>
+        <input id="meal-date" type="date" />
+        <button id="load-btn" type="button">급식 조회</button>
+      </section>
+
+      <section class="card">
+        <h2 id="result-title">오늘의 급식</h2>
+        <p id="status-text" class="status">조회 버튼을 눌러 급식 정보를 불러오세요.</p>
+        <ul id="meal-list" class="meal-list"></ul>
+        <div id="allergy-box" class="allergy-box" hidden>
+          <h3>알레르기 유발 식품 번호 안내</h3>
+          <ul id="allergy-list" class="allergy-list"></ul>
+        </div>
+      </section>
+
+      <section class="notice">
+        <h3>안내</h3>
+        <ul>
+          <li>데이터 출처: 나이스 교육정보 개방 포털(NEIS OpenAPI)</li>
+          <li>본 앱은 API KEY 없이 제공된 URL 파라미터로 조회합니다.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
